@@ -2,14 +2,16 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.selvaluo/sanliangban",
   "title": "三两半 · AI 营养工作台 (Sanliangban Nutrition Workbench)",
-  "description": "三两半 AI 营养工作台｜Deterministic home meal planning & nutrition MCP (free invite beta on website).",
-  "version": "1.0.0-beta.9",
+  "description": "三两半 AI 营养工作台｜Deterministic home meal planning & nutrition MCP (free 14-day trial).",
+  "version": "1.0.0-beta.10",
   "websiteUrl": "https://sanliangban.selvaluo.com/",
   "icons": [
     {
       "src": "https://sanliangban.selvaluo.com/landing-assets/logo.png",
       "mimeType": "image/png",
-      "sizes": ["256x256"]
+      "sizes": [
+        "256x256"
+      ]
     }
   ],
   "repository": {
