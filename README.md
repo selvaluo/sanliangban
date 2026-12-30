@@ -36,3 +36,46 @@
 - **参考标准**：权威食物营养成分表、《中国居民膳食指南（2022）》、《中国居民膳食营养素参考摄入量（2023）》（DRIs 2023）、《成人肥胖食养指南（2024 年版）》。
 - **非医疗声明**：三两半仅面向普通健康个人与家庭提供日常膳食实算参考，**不是医疗工具，不替代执业医生或临床营养师**；如家中有肾病、肝硬化、心衰、胰腺炎、进食障碍或糖尿病等需遵医嘱控食成员，请遵循医生或临床营养师方案。
 - **隐私与数据**：家庭营养资料托管于中国香港独立服务器，按账号严格物理隔离、零广告追踪、绝不用于训练大模型；支持导出纯中文副本，发信至 `hi@selvaluo.com` 核验后 7 个工作日内彻底注销删除。
+
+## 当前阶段与内测申请
+
+- **开放状态**：当前处于 **首批免费内测阶段**，在官网 [sanliangban.selvaluo.com](https://sanliangban.selvaluo.com/) 或 [1 分钟内测报名表](https://scnpom2aligk.feishu.cn/share/base/shrcntMcrkB0QFlU5xL7X49CEze) 申请即可免费获取 **14 天全功能邀请码**；后续开放公测后可直接注册使用。
+- **标准 MCP 客户端配置示例（Streamable HTTP + OAuth 2.1）**：
+
+```json
+{
+  "mcpServers": {
+    "sanliangban": {
+      "type": "streamable-http",
+      "url": "https://sanliangban.selvaluo.com/mcp"
+    }
+  }
+}
+```
+
+## 工具能力清单（MCP Tools）
+
+| 工具 | 能力说明 |
+| --- | --- |
+| `search_food_reference` / `calculate_food_nutrients` | 查询权威食物成分表（每 100g 可食部）并按实测重量换算营养素 |
+| `query_daily_nutrient_reference` / `calculate_personal_nutrition_targets` | 查询中国居民膳食营养素参考摄入量（DRIs 2023）与安全上限，核算个人 BMI、每日能量、三大营养素及各餐分配目标 |
+| `evaluate_existing_menu` | 对单餐到多日、单人到多人的已有食谱进行全量营养与食物多样性评价 |
+| `read_household_profile` / `save_household_profile` | 维护家庭成员档案、饮食偏好、忌口与家里常做家常菜库 |
+| `check_meal_plan` / `save_meal_plan` / `read_meal_plans` / `cancel_meal_plan` | 核算并管理日常家常排餐、一家同锅免称分盘与菜场生重折算 |
+| `week_meal_plan` | 统筹自然周排餐、12 项核心微量营养素盘点、冰箱库存抵扣与分批买菜清单 |
+| `open_workbench` | 打开可视化网页工作台（电脑与手机浏览器随时查看一周食谱与采购清单） |
+| `submit_problem_feedback` | 经用户确认后提交使用问题与改进建议 |
+
+---
+
+## English Overview
+
+**Sanliangban AI Nutrition Workbench (三两半 · AI 营养工作台)** is a remote **Streamable HTTP MCP server** (OAuth 2.1 Dynamic Client Registration + PKCE) that connects desktop and mobile MCP-compatible AI assistants (such as Codex, Claude Code, Cursor, Cherry Studio, etc.) to a deterministic household nutrition calculation engine backed by authoritative food composition tables and Chinese Dietary Reference Intakes (DRIs 2023).
+
+- **Website & Beta Application**: https://sanliangban.selvaluo.com/
+- **Remote MCP Endpoint**: `https://sanliangban.selvaluo.com/mcp` (`streamable-http`, OAuth 2.1 + PKCE, no local API key needed)
+- **Universal Skill Entry**: https://sanliangban.selvaluo.com/SKILL.md
+- **Web Workbench**: https://sanliangban.selvaluo.com/login
+- **Access Status**: **Free Invite-Only Beta** — apply in 1 minute on [our website](https://sanliangban.selvaluo.com/) (or [the signup form](https://scnpom2aligk.feishu.cn/share/base/shrcntMcrkB0QFlU5xL7X49CEze)) to receive a 14-day full-feature invite code via email.
+- **Key Capabilities**: Deterministic weekly home-cooked meal planning for individuals and families, shared-pot portioning without weighing cooked dishes, pantry inventory deduction & raw-weight grocery lists, 12-micronutrient weekly audits, and existing menu nutrition evaluation.
+- **Non-Medical Notice**: For healthy individuals and families for everyday meal planning reference only. Not a medical tool and does not replace licensed physicians or clinical dietitians.
